@@ -76,26 +76,32 @@ The matRad.m script can now be executed step by step:
 
 <a name="STF" />
 **1. generate steering file**
+
 [[/images/STFScreenshot.png]]
 
 <a name="doseCalc" />
 **2. dose calculation**
+
 [[/images/doseCalcScreenshot.png]]
 
 <a name="doseVis" />
 **3.dose visualization**
+
 [[/images/doseVisScreenshot.png]]
 
 <a name="invPlanning" />
 **4. inverse planning for IMRT**
+
 [[/images/invPlanningScreenshot.png]]
 
 <a name="sequencing" />
 **5. sequencing**
+
 [[/images/sequencingScreenshot.png]]
 
 <a name="DVH" />
 **6. calculate DVH and conformity index**
+
 [[/images/DVHScreenshot.png]]
 
 <a name="step5" />
