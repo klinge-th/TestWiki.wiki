@@ -59,7 +59,7 @@ To evaluate a single section you have to "activate" it (left mouse-click inside 
 
 Now you can execute the first section. You should get a visualization of the planning-CT.
 
-[[/images/visPatScreenshot.png | height = 500px]]
+[[/images/visPatScreenshot.png | width = 650px]]
 
 <a name="STF" />
 **2. generate steering file**
@@ -84,11 +84,12 @@ Again the progress should be shown in the Command Window.
 [[/images/doseCalcProgScreenshot.png]]
 
 <a name="doseVis" />
-**4.dose visualization**
+**4. dose visualization**
 
 In this section the dose is calculated using default bixel weights of 1. The resulting dose distribution is then visualized.
 
 [[/images/doseVisScreenshot.png]]
+[[/images/doseVisScreenshot2.png | width = 650px]]
 
 <a name="invPlanning" />
 **5. inverse planning for IMRT**
@@ -97,6 +98,14 @@ In this section the inverse planning is executed to find the bixel weights minim
 
 [[/images/invPlanningScreenshot.png]]
 
+During this process, the current objective function value is displayed:
+
+[[/images/invPlanningProgScreenshot.png]]
+
+Once the objective function is minimized, the dose distribution, using the optimized beam weights, is calculated and visualized:
+
+[[/images/invPlanningVisScreenshot.png | width = 650px]]
+
 <a name="sequencing" />
 **6. sequencing**
 
@@ -104,12 +113,18 @@ For photon IMRT the application of a multileaf collimator is necessary. By seque
 
 [[/images/sequencingScreenshot.png]]
 
+Once the sequencing is finished, the new dose distribution is calculated and visualized:
+
+[[/images/sequencingVisScreenshot.png | width = 650px]]
+
 <a name="DVH" />
 **7. calculate DVH and conformity index**
 
 In this section the Dose-Volume-Histogram and the conformity index are calculated and visualized.
 
 [[/images/DVHScreenshot.png]]
+
+[[/images/DVHVisScreenshot.png | width = 650px]]
 
 <a name="step4" />
 ## Step 4: Import additional patient data
