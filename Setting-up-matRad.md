@@ -47,7 +47,7 @@ In the first section the patient specific parameters have to be set ([see image 
 
 <a name="patientSelection" />
 **Selecting a patient**
-The lines 35-38 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use.
+The lines 35-38 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different Volumes (min. dose, max. dose, penalties) are set within the patient data set (cst). If you wish you can adjust these parameters before executing matRad.
 
 <a name="angles" />
 **Selecting beam angles**
@@ -76,32 +76,32 @@ The matRad.m script can now be executed step by step:
 
 <a name="STF" />
 **1. generate steering file**
-
+In this section the steering file (stf) is created and the matRad steering information is stored as a struct.
 [[/images/STFScreenshot.png]]
 
 <a name="doseCalc" />
 **2. dose calculation**
-
+In this section the Dij-matrix for calculated.
 [[/images/doseCalcScreenshot.png]]
 
 <a name="doseVis" />
 **3.dose visualization**
-
+In this section the dose is calculated using default bixel weights of 1. The resulting dose distribution is then visualized.
 [[/images/doseVisScreenshot.png]]
 
 <a name="invPlanning" />
 **4. inverse planning for IMRT**
-
+In this section the inverse planning is executed to find the bixel weights minimizing the objective function.
 [[/images/invPlanningScreenshot.png]]
 
 <a name="sequencing" />
 **5. sequencing**
-
+For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The fourth input of matRad_xiaLeafSequencing(wOpt,stf,pln,**7**,0) is the number of stratification levels. You can adjust this number to use the number of levels you want.
 [[/images/sequencingScreenshot.png]]
 
 <a name="DVH" />
 **6. calculate DVH and conformity index**
-
+In this section the Dose-Volume-Histogram and the conformity index are calculated and visualized.
 [[/images/DVHScreenshot.png]]
 
 <a name="step5" />
