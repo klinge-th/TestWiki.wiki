@@ -52,12 +52,12 @@ The matRad.m script can now be executed step by step:
 6. [sequencing](#sequencing)
 7. [calculate DVH and conformity index](#DVH)
 
+To evaluate a single section you have to "activate" it (left mouse-click inside section) and then use "ctrl + enter" or use right mouse-click -> Evaluate Current Section.
+
 <a name="Settings" />
 **1. load settings**
 
-Now you can execute the first section. You should get a [visualization of the planning-CT](#visPatient)
-<a name="visPatient" />
-Screenshot of the visualization:
+Now you can execute the first section. You should get a visualization of the planning-CT.
 
 [[/images/visPatScreenshot.png | height = 500px]]
 
@@ -70,12 +70,18 @@ In this section the steering file (stf) is created and the matRad steering infor
 
 The Command Window should show you the progress
 
+[[/images/calcSTFScreenshot.png]]
+
 <a name="doseCalc" />
 **3. dose calculation**
 
 In this section the Dij-matrix for the defined beam angles is calculated.
 
 [[/images/doseCalcScreenshot.png]]
+
+Again the progress should be shown in the Command Window.
+
+[[/images/doseCalcProgScreenshot.png]]
 
 <a name="doseVis" />
 **4.dose visualization**
