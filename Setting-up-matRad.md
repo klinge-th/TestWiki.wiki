@@ -26,7 +26,7 @@ Once you downloaded the matRad.zip folder you can unzip the files to your desire
 
 If you wish to use the matRad repository you need to clone it. It is recommended to first fork the repository, otherwise you will not be able to push changes to the online repository (unless you are a collaborator).
 
-To clone the repository you can either use the url ([Cloning a repository](https://help.github.com/articles/cloning-a-repository/)) to download the files via the command line or click the "Clone in Desktop" button. Both options are provided on the [matRad github page](https://github.com/e0404/matRad).
+To clone the repository you can either use the url (see [Cloning a repository](https://help.github.com/articles/cloning-a-repository/)) to download the files via the command line or click the "Clone in Desktop" button. Both options are provided on the [matRad github page](https://github.com/e0404/matRad).
 
 <a name="step2" />
 ## Step 2: Open matRad folder in MATLAB
