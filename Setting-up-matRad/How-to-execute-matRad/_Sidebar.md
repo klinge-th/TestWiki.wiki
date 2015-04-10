@@ -7,6 +7,11 @@
 - [Step 3: Execute inverse planning](#step3)
 	- [3.1 load settings](#Settings)
 	- [3.2 generate steering file](#STF)
+	- [3.3 dose calculation](#doseCalc)
+	- [3.4 dose visualization](#doseVis)
+	- [3.5 inverse planning for IMRT](#invPlanning)
+	- [3.6 sequencing](#sequencing)
+	- [3.7 calculate DVH and conformity index](#DVH)
 - [Step 4: Import additional patient data](#step4)
 
 **Useful resources**  
