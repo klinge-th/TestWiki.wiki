@@ -6,6 +6,7 @@
 - [Step 2: Set patient-specific parameters](#step2) 
 - [Step 3: Execute inverse planning](#step3)
 - [Step 4: Import additional patient data](#step4)
+
 **Useful resources**  
 
 - [[about-matRad]]  
