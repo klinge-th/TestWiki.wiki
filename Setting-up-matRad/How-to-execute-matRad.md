@@ -6,7 +6,7 @@
 4. [Import additional patient data](#step4)
 
 <a name="step1" />
-## Step 2: Open matRad folder in MATLAB
+## Step 1: Open matRad folder in MATLAB
 
 To use matRad you need to open the matRad folder in MATLAB.
 Open MATLAB and navigate to the location of the files, if you have cloned the repository it is most likely located in your local Github folder (e.g."C:\Users\username\Documents\GitHub\matRad").
@@ -15,7 +15,7 @@ Inside the matRad folder there are several MATLAB-functions used to run matRad, 
 The main script to run matRad is called "matRad.m". It can be executed section by section.
 
 <a name="step2" />
-## Step 3: Set patient-specific parameters
+## Step 2: Set patient-specific parameters
 In the first section the patient specific parameters have to be set ([see image below](#parametersScreenshot)).:
 
 1. [Which patient (-data) should be loaded](#patientSelection)
@@ -41,7 +41,7 @@ Screenshot of the parameters section:
 [[/images/parametersScreenshot.png]]
 
 <a name="step3" />
-## Step 4: Execute inverse planning
+## Step 3: Execute inverse planning
 The matRad.m script can now be executed step by step:
 
 1. [generate steering file](#STF)
@@ -94,6 +94,6 @@ In this section the Dose-Volume-Histogram and the conformity index are calculate
 [[/images/DVHScreenshot.png]]
 
 <a name="step4" />
-## Step 5: Import additional patient data
+## Step 4: Import additional patient data
 
 This functionality is not yet fully supported
