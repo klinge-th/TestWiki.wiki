@@ -1,34 +1,11 @@
-[**HOME**](Home) > [**MATRAD SETUP GUIDE**](Setting up matRad)
+﻿To execute the matRad script using MATLAB you need to:
 
-1. [Get a local copy of matRad](#step1)
-2. [Open matRad folder in MATLAB](#step2)
-3. [Set patient-specific parameters](#step3)
-4. [Execute inverse planning](#step4)
-5. [Import additional patient data](#step5)
+1. [Open matRad folder in MATLAB](#step1)
+2. [Set patient-specific parameters](#step2)
+3. [Execute inverse planning](#step3)
+4. [Import additional patient data](#step4)
 
 <a name="step1" />
-## Step 1: Get a local copy of matRad
-
-To get a local copy of [matRad](https://github.com/e0404/matRad) you have two options:
-
-1. [Download the .zip folder](#getCopy1)
-2. [Clone the Repository](#getCopy2)
-
-<a name="getCopy1" />
-**Dowloading the matRad.zip folder**
-
-To get a copy of matRad you can either download the *.zip folder from the [matRad repository on Github](https://github.com/e0404/matRad) or use [this link](https://github.com/e0404/matRad/archive/master.zip).
-
-Once you downloaded the matRad.zip folder you can unzip the files to your desired location.
-
-<a name="getCopy2" />
-**Cloning the matRad Repository**
-
-If you wish to use the matRad repository you need to clone it. It is recommended to first fork the repository, otherwise you will not be able to push changes to the online repository (unless you are a collaborator).
-
-To clone the repository you can either use the url (see [Cloning a repository](https://help.github.com/articles/cloning-a-repository/)) to download the files via the command line or click the "Clone in Desktop" button. Both options are provided on the [matRad github page](https://github.com/e0404/matRad).
-
-<a name="step2" />
 ## Step 2: Open matRad folder in MATLAB
 
 To use matRad you need to open the matRad folder in MATLAB.
@@ -37,7 +14,7 @@ Open MATLAB and navigate to the location of the files, if you have cloned the re
 Inside the matRad folder there are several MATLAB-functions used to run matRad, named "matRad_*.m, and *.mat files containing base data and exemplary patient data sets.
 The main script to run matRad is called "matRad.m". It can be executed section by section.
 
-<a name="step3" />
+<a name="step2" />
 ## Step 3: Set patient-specific parameters
 In the first section the patient specific parameters have to be set ([see image below](#parametersScreenshot)).:
 
@@ -63,7 +40,7 @@ The other parameters set in this section are generated automatically and should 
 Screenshot of the parameters section:
 [[/images/parametersScreenshot.png]]
 
-<a name="step4" />
+<a name="step3" />
 ## Step 4: Execute inverse planning
 The matRad.m script can now be executed step by step:
 
@@ -116,7 +93,7 @@ In this section the Dose-Volume-Histogram and the conformity index are calculate
 
 [[/images/DVHScreenshot.png]]
 
-<a name="step5" />
+<a name="step4" />
 ## Step 5: Import additional patient data
 
 This functionality is not yet fully supported
