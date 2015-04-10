@@ -36,9 +36,16 @@ The Radiation mode can be set in line 50 in the [screenshot](#parametersScreensh
 
 The other parameters set in this section are generated automatically and should not be changed.
 
+
 <a name="parametersScreenshot" />
 Screenshot of the parameters section:
 [[/images/parametersScreenshot.png]]
+
+Now you can execute the first section. You should get an [visualization of the planning-CT](#visPatient)
+
+<a name="visPatient" />
+Screenshot of the visualization:
+[[/images/visPatScreenshot.png]]
 
 <a name="step3" />
 ## Step 3: Execute inverse planning
@@ -57,6 +64,8 @@ The matRad.m script can now be executed step by step:
 In this section the steering file (stf) is created and the matRad steering information is stored as a struct.
 
 [[/images/STFScreenshot.png]]
+
+The Command Window should show you the progress
 
 <a name="doseCalc" />
 **2. dose calculation**
