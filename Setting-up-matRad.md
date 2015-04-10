@@ -119,4 +119,4 @@ In this section the Dose-Volume-Histogram and the conformity index are calculate
 <a name="step5" />
 ## Step 5: Import additional patient data
 
-EMPTY
+This functionality is not yet fully supported
