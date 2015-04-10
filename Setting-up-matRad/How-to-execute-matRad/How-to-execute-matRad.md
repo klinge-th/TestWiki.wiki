@@ -36,30 +36,33 @@ The Radiation mode can be set in line 50 in the [screenshot](#parametersScreensh
 
 The other parameters set in this section are generated automatically and should not be changed.
 
-
 <a name="parametersScreenshot" />
 Screenshot of the parameters section:
 [[/images/parametersScreenshot.png]]
-
-Now you can execute the first section. You should get an [visualization of the planning-CT](#visPatient)
-
-<a name="visPatient" />
-Screenshot of the visualization:
-[[/images/visPatScreenshot.png]]
 
 <a name="step3" />
 ## Step 3: Execute inverse planning
 The matRad.m script can now be executed step by step:
 
-1. [generate steering file](#STF)
-2. [dose calculation](#doseCalc)
-3. [dose visualization](#doseVis)
-4. [inverse planning for IMRT](#invPlanning)
-5. [sequencing](#sequencing)
-6. [calculate DVH and conformity index](#DVH)
+1. [load settings](#Settings)
+2. [generate steering file](#STF)
+3. [dose calculation](#doseCalc)
+4. [dose visualization](#doseVis)
+5. [inverse planning for IMRT](#invPlanning)
+6. [sequencing](#sequencing)
+7. [calculate DVH and conformity index](#DVH)
+
+<a name="Settings" />
+**1. load settings**
+
+Now you can execute the first section. You should get a [visualization of the planning-CT](#visPatient)
+<a name="visPatient" />
+Screenshot of the visualization:
+
+[[/images/visPatScreenshot.png | height = 500px]]
 
 <a name="STF" />
-**1. generate steering file**
+**2. generate steering file**
 
 In this section the steering file (stf) is created and the matRad steering information is stored as a struct.
 
@@ -68,35 +71,35 @@ In this section the steering file (stf) is created and the matRad steering infor
 The Command Window should show you the progress
 
 <a name="doseCalc" />
-**2. dose calculation**
+**3. dose calculation**
 
 In this section the Dij-matrix for the defined beam angles is calculated.
 
 [[/images/doseCalcScreenshot.png]]
 
 <a name="doseVis" />
-**3.dose visualization**
+**4.dose visualization**
 
 In this section the dose is calculated using default bixel weights of 1. The resulting dose distribution is then visualized.
 
 [[/images/doseVisScreenshot.png]]
 
 <a name="invPlanning" />
-**4. inverse planning for IMRT**
+**5. inverse planning for IMRT**
 
 In this section the inverse planning is executed to find the bixel weights minimizing the objective function.
 
 [[/images/invPlanningScreenshot.png]]
 
 <a name="sequencing" />
-**5. sequencing**
+**6. sequencing**
 
 For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The fourth input of matRad_xiaLeafSequencing(wOpt,stf,pln,**7**,0) is the number of stratification levels. You can adjust this number to use the number of levels you want.
 
 [[/images/sequencingScreenshot.png]]
 
 <a name="DVH" />
-**6. calculate DVH and conformity index**
+**7. calculate DVH and conformity index**
 
 In this section the Dose-Volume-Histogram and the conformity index are calculated and visualized.
 
