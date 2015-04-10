@@ -6,5 +6,5 @@
 
 **Useful resources**  
 
-- [[about-matRad/about-matRad]]
+- [about matRad](about-matRad)
 - [[FAQ]] 
