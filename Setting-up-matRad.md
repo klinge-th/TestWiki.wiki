@@ -84,7 +84,7 @@ In this section the steering file (stf) is created and the matRad steering infor
 <a name="doseCalc" />
 **2. dose calculation**
 
-In this section the Dij-matrix for calculated.
+In this section the Dij-matrix for the defined beam angles is calculated.
 
 [[/images/doseCalcScreenshot.png]]
 
