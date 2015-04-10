@@ -51,7 +51,7 @@ The lines 35-38 in the [screenshot](#parametersScreenshot) show the patient data
 
 <a name="angles" />
 **Selecting beam angles**
-The lines 45-46 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure, that you always create pairs of gantry and couch angles!
+The lines 45-46 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure, that you always create pairs of gantry and couch angles, otherwise you won't be able to execute the inverse planning!
 
 <a name="radMode" />
 **Selecting radiation mode**
@@ -65,8 +65,38 @@ Screenshot of the parameters section:
 
 <a name="step4" />
 ## Step 4: Execute inverse planning
+The matRad.m script can now be executed step by step:
 
-EMPTY
+1. [generate steering file](#STF)
+2. [dose calculation](#doseCalc)
+3. [dose visualization](#doseVis)
+4. [inverse planning for IMRT](#invPlanning)
+5. [sequencing](#sequencing)
+6. [calculate DVH and conformity index](#DVH)
+
+<a name="STF" />
+**1. generate steering file**
+[[/images/STFScreenshot.png]]
+
+<a name="doseCalc" />
+**2. dose calculation**
+[[/images/doseCalcScreenshot.png]]
+
+<a name="doseVis" />
+**3.dose visualization**
+[[/images/doseVisScreenshot.png]]
+
+<a name="invPlanning" />
+**4. inverse planning for IMRT**
+[[/images/invPlanningScreenshot.png]]
+
+<a name="sequencing" />
+**5. sequencing**
+[[/images/sequencingScreenshot.png]]
+
+<a name="DVH" />
+**6. calculate DVH and conformity index**
+[[/images/DVHScreenshot.png]]
 
 <a name="step5" />
 ## Step 5: Import additional patient data
