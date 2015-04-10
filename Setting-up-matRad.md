@@ -40,7 +40,7 @@ The main skript to run matRad is called "matRad.m".
 <a name="step3" />
 ## Step 3: Set patient-specific parameters
 
-[[/images/users.png]]
+[[/images/parametersScreenshot.png]]
 
 <a name="step4" />
 ## Step 4: Execute inverse planning
