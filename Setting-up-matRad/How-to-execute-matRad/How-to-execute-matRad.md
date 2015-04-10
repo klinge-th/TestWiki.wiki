@@ -109,7 +109,7 @@ Once the objective function is minimized, the dose distribution, using the optim
 <a name="sequencing" />
 **6. sequencing**
 
-For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The fourth input of matRad_xiaLeafSequencing(wOpt,stf,pln,**7**,0) is the number of stratification levels. You can adjust this number to use the number of levels you want.
+For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The fourth input of _matRad_xiaLeafSequencing(wOpt,stf,pln,**7**,0)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
 
 [[/images/sequencingScreenshot.png]]
 
