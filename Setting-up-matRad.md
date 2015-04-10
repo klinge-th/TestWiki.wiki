@@ -35,11 +35,32 @@ To use matRad you need to open the matRad folder in MATLAB.
 Open MATLAB and navigate to the location of the files, if you have cloned the repository it is most likely located in your local Github folder (e.g."C:\Users\username\Documents\GitHub\matRad").
 
 Inside the matRad folder there are several MATLAB-functions used to run matRad, named "matRad_*.m, and *.mat files containing base data and exemplary patient data sets.
-The main skript to run matRad is called "matRad.m".
+The main script to run matRad is called "matRad.m". It can be executed section by section.
 
 <a name="step3" />
 ## Step 3: Set patient-specific parameters
+In the first section the patient specific parameters have to be set ([see image below](#parametersScreenshot)).:
 
+1. [Which patient (-data) should be loaded](#patientSelection)
+2. [Which beam angles should be used](#angles)
+3. [Which radiation mode should be used](#radMode)
+
+<a name="patientSelection" />
+**Selecting a patient**
+The lines 35-38 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use.
+
+<a name="angles" />
+**Selecting beam angles**
+The lines 45-46 in the [screenshot](#parametersScreenshot) are used to set the gantry and couch angles. Here you can set any angles from 0-359°. Make sure, that you always create pairs of gantry and couch angles!
+
+<a name="radMode" />
+**Selecting radiation mode**
+The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. If you decide to use protons or carbon, it is possible to set the lateral spot spacing.
+
+The other parameters set in this section are generated automatically and should not be changed.
+
+<a name="parametersScreenshot" />
+Screenshot of the parameters section:
 [[/images/parametersScreenshot.png]]
 
 <a name="step4" />
