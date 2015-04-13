@@ -4,7 +4,7 @@ This wiki is used to test the features of a wiki.
 
 [![About matRad][https://github.com/klinge-th/TestWiki/wiki/images/setupIcon.png]][1]
 
-[[/images/aboutIcon.png]]
+[[/images/setupIcon.png]]
 
 
 
