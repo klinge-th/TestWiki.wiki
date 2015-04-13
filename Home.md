@@ -2,7 +2,7 @@ Welcome to the TestWiki wiki!
 
 This wiki is used to test the features of a wiki.
 
-[![About matRad][https://github.com/klinge-th/TestWiki/wiki/images/aboutIcon.png]][1]
+[![About matRad][https://github.com/klinge-th/TestWiki/wiki/images/setupIcon.png]][1]
 
 
 
