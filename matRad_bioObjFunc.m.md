@@ -1,3 +1,3 @@
 under construction...
 
-[[/images/underConstruction.png]]
+[[/images/underConstruction.png | width = 350px]]
