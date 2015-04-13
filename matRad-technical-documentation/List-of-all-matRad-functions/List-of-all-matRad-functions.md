@@ -1,4 +1,4 @@
-LIST ALL FUNCTIONS (minimal description of function and link to it)
+On this page you can find an alphabetical list of all MATLAB functions, including a short description of their purpose, that are used for the execution of matRad.
 
 #alphabetical list of all functions used in matRad
 
