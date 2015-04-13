@@ -2,17 +2,20 @@ Welcome to the TestWiki wiki!
 
 This wiki is used to test the features of a wiki.
 
-[![screenshot][2]][1]
+[![About matRad][https://github.com/klinge-th/TestWiki/wiki/images/aboutIcon.png]][1]
 
 
- [1]: http://stackoverflow.com
- [2]: /images/setupIcon.png
+
 
 
 ## Quick navigation
  
 | About matRad             	   | Setup Guide              	      | Technical Documentation		 |
 |----------------------------------|----------------------------------|----------------------------------|
-| [[/images/aboutIconThick2.png]]  | [[/images/setupIcon.png]]    | [[/images/technicalDocumentationIcon.png]] |
-|[[About matRad|about-matRad]] |[[Setup Guide|Setting-up-matRad]]|[[Technical Documentation|matRad-technical-documentation]]|
+| [![About matRad][https://github.com/klinge-th/TestWiki/wiki/images/aboutIcon.png]][1]  | [![Setup Guide][https://github.com/klinge-th/TestWiki/wiki/images/setupIcon.png]][1]    | 
+[![Technical Documentation][https://github.com/klinge-th/TestWiki/wiki/images/technicalDocumentationIcon.png]][1]|[[About matRad|about-matRad]] |[[Setup Guide|Setting-up-matRad]]|[[Technical Documentation|matRad-technical-documentation]]|
 | Introducing matRad - what it does | A how-to guide to successfully running matRad | Technical documentation on matRad and its functions | 
+
+ [1]: http://stackoverflow.com
+ [2]: http://stackoverflow.com
+ [3]: http://stackoverflow.com
