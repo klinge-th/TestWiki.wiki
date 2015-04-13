@@ -2,9 +2,6 @@ Welcome to the TestWiki wiki!
 
 This wiki is used to test the features of a wiki.
 
-[[/images/setupIcon(klein).png]]
-
-
 
 ## Quick navigation
  
