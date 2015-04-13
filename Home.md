@@ -2,9 +2,6 @@ Welcome to the TestWiki wiki!
 
 This wiki is used to test the features of a wiki.
 
-[[/images/setupIcon.png | width = 64px]]
-
-
 
 ## Quick navigation
  
@@ -17,6 +14,6 @@ This wiki is used to test the features of a wiki.
  [1]: about-matRad
  [2]: Setting-up-matRad
  [3]: matRad-technical-documentation
- [4]: https://github.com/klinge-th/TestWiki/wiki/images/aboutIconThick2.png
- [5]: https://github.com/klinge-th/TestWiki/wiki/images/setupIcon.png
- [6]: https://github.com/klinge-th/TestWiki/wiki/images/technicalDocumentationIcon.png
+ [4]: https://github.com/klinge-th/TestWiki/wiki/images/aboutIconThick2(klein).png
+ [5]: https://github.com/klinge-th/TestWiki/wiki/images/setupIcon(klein).png
+ [6]: https://github.com/klinge-th/TestWiki/wiki/images/technicalDocumentationIcon(klein).png
