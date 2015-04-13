@@ -6,10 +6,10 @@ This wiki is used to test the features of a wiki.
 
 ## Quick navigation
  
-| About matRad             	   | Setup Guide              	      | Technical Documentation		 |
-|----------------------------------|----------------------------------|----------------------------------|
-| [![About matRad][4]][1]          | [![Setup Guide][5]][2]        | [![Technical Documentation][6]][3]  | 
-[[About matRad|about-matRad]] |[[Setup Guide|Setting-up-matRad]]|[[Technical Documentation|matRad-technical-documentation]]|
+| About matRad             	  | Setup Guide              	    | Technical Documentation	      |
+|:-------------------------------:|:-------------------------------:|:-------------------------------:|
+| [![About matRad][4]][1]         | [![Setup Guide][5]][2]          | [![Technical Documentation][6]][3] | 
+| [[About matRad|about-matRad]]   | [[Setup Guide|Setting-up-matRad]]|[[Technical Documentation|matRad-technical-documentation]] |
 | Introducing matRad - what it does | A how-to guide to successfully running matRad | Technical documentation on matRad and its functions | 
 
  [1]: about-matRad
