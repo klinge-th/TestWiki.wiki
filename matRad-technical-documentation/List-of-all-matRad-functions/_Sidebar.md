@@ -1,4 +1,4 @@
-﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[**List Of all matRad functions**](List-Of-all-matRad-functions)
+﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[**List of all matRad functions**](List-Of-all-matRad-functions)
 
 - [**matRad.m**](matRad.m)
 - [**matRad_bioObjFunc.m**](matRad_bioObjFunc.m)
