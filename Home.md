@@ -9,7 +9,7 @@ This wiki is used to test the features of a wiki.
  
 | About matRad             	  | Setup Guide              	    | Technical Documentation	      |
 |:-------------------------------:|:-------------------------------:|:-------------------------------:|
-| [[[/images/aboutIconThick2(klein).png]]][1]         | [[[/images/setupIcon(klein).png]]][2] | [![Technical Documentation][6]][3] | 
+|[![About][6]][3]          | [[[/images/setupIcon(klein).png]]][2] | [![Technical Documentation][6]][3] | 
 | [[About matRad|about-matRad]]   | [[Setup Guide|Setting-up-matRad]]|[[Technical Documentation|matRad-technical-documentation]] |
 | Introducing matRad - what it does | A how-to guide to successfully running matRad | Technical documentation on matRad and its functions | 
 
