@@ -1,18 +1,19 @@
-The technical documentaion gives an overview of the main structure of matRad:
+The technical documentation gives an overview of the main structure of matRad:
 
+SHOW GRAPHIC OF THE MAIN "STEPS" OF THE execution.
 
-** Patient parameters **
+**[Patient parameters](patient-parameters)**
 
-** Generate steering file **
+**[Generating steering file](genSTF)**
 
-** Calculate Dose-influence matrix **
+**[Calculating dose-influence matrix (Dij)](calcDij)**
 
-** Dose visualization **
+**[Inverse planning](invPlanning)**
 
-** Inverse planning **
+**[Sequencing](sequencing)**
 
-** Sequencing **
+**[Dose visualization](visDose)**
 
-** DVH and conformity index **
+**[DVH and conformity index](DVHandConformity)**
 
-**List of all matRad functions**
+**[List of all matRad functions](listOfFunctions)**
