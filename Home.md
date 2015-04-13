@@ -13,8 +13,8 @@ This wiki is used to test the features of a wiki.
 | Introducing matRad - what it does | A how-to guide to successfully running matRad | Technical documentation on matRad and its functions | 
 
  [1]: about-matRad
- [2]: http://stackoverflow.com
- [3]: http://stackoverflow.com
+ [2]: Setting-up-matRad
+ [3]: matRad-technical-documentation
  [4]: https://github.com/klinge-th/TestWiki/wiki/images/aboutIconThick2.png
  [5]: https://github.com/klinge-th/TestWiki/wiki/images/setupIcon.png
  [6]: https://github.com/klinge-th/TestWiki/wiki/images/technicalDocumentationIcon.png
