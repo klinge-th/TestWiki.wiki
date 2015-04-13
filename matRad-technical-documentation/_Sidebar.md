@@ -1,13 +1,13 @@
 ﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)
 
-- [Patient parameters](patient-parameters)
-- [Generating steering file](genSTF)
-- [Calculating dose-influence matrix (Dij)](calcDij)
-- [Inverse planning](invPlanning)
-- [Sequencing](sequencing)
+- [Patient parameters](Patient-parameters)
+- [Generating steering file](Generating-a-steering-file)
+- [Calculating dose-influence matrix (Dij)](Calculating-the-dose-influence-matrix)
+- [Inverse planning](Inverse-planning)
+- [Sequencing](Sequencing)
 - [Dose visualization](visDose)
-- [DVH and conformity index](DVHandConformity)
-- [List of all matRad functions](listOfFunctions)
+- [DVH and conformity index](DVH-and-conformity index)
+- [List of all matRad functions](list-Of-all-Functions)
 
 **Useful resources**  
 
