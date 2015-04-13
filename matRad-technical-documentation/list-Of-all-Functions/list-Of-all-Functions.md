@@ -1,7 +1,7 @@
 LIST ALL FUNCTIONS (minimal description of function and link to it)
 
 #alphabetical list of all functions used in matRad
-- [**matRad**](matRad)
+- [**matRad.m**](matRad.m)
 - [**matRad_bioObjFunc**](matRad_bioObjFunc)
 - [**matRad_calcDVH**](matRad_calcDVH)
 - [**matRad_calcLQParameter**](matRad_calcLQParameter)
