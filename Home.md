@@ -2,6 +2,11 @@ Welcome to the TestWiki wiki!
 
 This wiki is used to test the features of a wiki.
 
+[![screenshot][2]][1]
+
+
+ [1]: http://stackoverflow.com
+ [2]: http://phpcode.eu/images/1316518785.php
 
 
 ## Quick navigation
