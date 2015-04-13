@@ -1,6 +1,6 @@
 The technical documentation gives an overview of the main structure of matRad:
 
-SHOW GRAPHIC OF THE MAIN "STEPS" OF THE execution.
+[[/images/technicalWorkflow.png]]
 
 **[Patient parameters](Patient-parameters)**
 
