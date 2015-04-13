@@ -16,4 +16,4 @@ The technical documentation gives an overview of the main structure of matRad:
 
 **[DVH and conformity index](DVH-and-conformity-index)**
 
-**[List of all matRad functions](list-Of-all-Functions)**
+**[List of all matRad functions](List-of-all-matRad-functions)**
