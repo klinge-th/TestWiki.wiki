@@ -6,7 +6,7 @@ This wiki is used to test the features of a wiki.
 
 
  [1]: http://stackoverflow.com
- [2]: [[/images/setupIcon.png]]
+ [2]: /images/setupIcon.png
 
 
 ## Quick navigation
