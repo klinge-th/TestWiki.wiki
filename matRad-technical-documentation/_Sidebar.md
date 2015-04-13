@@ -5,8 +5,8 @@
 - [Calculating dose-influence matrix (Dij)](Calculating-the-dose-influence-matrix)
 - [Inverse planning](Inverse-planning)
 - [Sequencing](Sequencing)
-- [Dose visualization](visDose)
-- [DVH and conformity index](DVH-and-conformity index)
+- [Dose visualization](Visualizing-the-dose-distribution)
+- [DVH and conformity index](DVH-and-conformity-index)
 - [List of all matRad functions](list-Of-all-Functions)
 
 **Useful resources**  
