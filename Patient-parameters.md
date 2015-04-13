@@ -1,0 +1,4 @@
+First of all the patient parameters have to be set:
+
+
+LABERN WAS SO "VON HAND" GESETZT WIRD UND DANN DIE FUNKTIONEN VERLINKEN, DIE BENUTZT WERDEN (E.G. ISOCENTER)
