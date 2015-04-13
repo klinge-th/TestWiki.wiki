@@ -6,7 +6,7 @@ This wiki is used to test the features of a wiki.
 
 
  [1]: http://stackoverflow.com
- [2]: http://phpcode.eu/images/1316518785.php
+ [2]: https://openclipart.org/download/172206/Icon-set-Notifications.svg
 
 
 ## Quick navigation
