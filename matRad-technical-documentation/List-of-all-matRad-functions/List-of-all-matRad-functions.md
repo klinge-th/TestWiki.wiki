@@ -2,8 +2,8 @@ LIST ALL FUNCTIONS (minimal description of function and link to it)
 
 #alphabetical list of all functions used in matRad
 
- MATLAB function							| Short description
- :----------------------------------------------------------------------|-----------------------------------------------------------------------------------
+  MATLAB function							| Short description
+ :----------------------------------------------------------------------|----------------------------------------
  [**matRad.m**](matRad.m)						| This is the main script that is used to run matRad and call all required functions.
  [**matRad_bioObjFunc.m**](matRad_bioObjFunc.m)				| Short-description not yet available...
  [**matRad_calcDVH.m**](matRad_calcDVH.m)				| Short-description not yet available...
