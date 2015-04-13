@@ -12,7 +12,7 @@ This wiki is used to test the features of a wiki.
 [[About matRad|about-matRad]] |[[Setup Guide|Setting-up-matRad]]|[[Technical Documentation|matRad-technical-documentation]]|
 | Introducing matRad - what it does | A how-to guide to successfully running matRad | Technical documentation on matRad and its functions | 
 
- [1]: http://stackoverflow.com
+ [1]: about-matRad
  [2]: http://stackoverflow.com
  [3]: http://stackoverflow.com
  [4]: https://github.com/klinge-th/TestWiki/wiki/images/aboutIconThick2.png
