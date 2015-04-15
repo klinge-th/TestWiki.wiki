@@ -25,6 +25,8 @@ matRad development is driven by the research group [Optimization Algorithms](htt
 * Peter Ziegenhein ([ICR](http://www.icr.ac.uk/))
 * Thomas Klinge ([DKFZ](http://www.dkfz.de))
 * Oliver Jäkel ([DKFZ](http://www.dkfz.de)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1)/[Heidelberg University Clinic](http://www.heidelberg-university-hospital.com/Radiation-Therapy.137.0.html))
+* Hans-Peter Wieser ([DKFZ](http://www.dkfz.de))
+* Cindy Herrmann ([DKFZ](http://www.dkfz.de))
 
 We are actively looking for beta testers that can provide external feedback on our code and developers that would like to take an active role in the future. Do not hesitate and get in touch.
 
