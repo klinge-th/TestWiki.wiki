@@ -7,7 +7,7 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
  [**matRad.m**](matRad.m)						| This is the main script that is used to run matRad and call all required functions.
  [**matRad_bioObjFunc.m**](matRad_bioObjFunc.m)				| Short-description not yet available...[[/images/underConstruction.png | width = 64px]]
  [**matRad_calcDVH.m**](matRad_calcDVH.m)				| Function to calculate the points of a DVH (dose-volume-histogram) for all given VOIs (volumes of interest). The results are displayed together with several dose parameters.
- [**matRad_calcLQParameter.m**](matRad_calcLQParameter.m)		| Function to calculate the alpha- and beta-values at a certain depth in dependence on the tissuetype and radiation mode.
+ [**matRad_calcLQParameter.m**](matRad_calcLQParameter.m)		| Function to calculate the &#945;- and &#946;-values at a certain depth in dependence on the tissue type and radiation mode.
  [**matRad_calcParticleDose.m**](matRad_calcParticleDose.m)		| Function creates the Dij-struct (containing the dose-influence-matrix) for the given patient and beam configuration when using protons or carbon ions.
  [**matRad_calcParticleDoseBixel.m**](matRad_calcParticleDoseBixel.m)	| Function calculates the dose deposition of a single bixel of a certain beam.
  [**matRad_calcPhotonDose.m**](matRad_calcPhotonDose.m)			| Function creates the Dij-struct (containing the dose-influence-matrix) for the given patient and beam configuration when using photons
