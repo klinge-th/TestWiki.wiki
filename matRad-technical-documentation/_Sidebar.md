@@ -7,7 +7,7 @@
 - [Sequencing](Sequencing)
 - [Dose visualization](Visualizing-the-dose-distribution)
 - [DVH and conformity index](DVH-and-conformity-index)
-- [List of all matRad functions](list-Of-all-Functions)
+- [List of all matRad functions](List-of-all-matRad-functions)
 
 **Useful resources**  
 
