@@ -1,4 +1,4 @@
-[ [[/images/matrad02.png]] ][4]
+[ [[/images/matrad02.png | width = 128px]] ][4]
 
 Welcome to the TestWiki wiki!
 
