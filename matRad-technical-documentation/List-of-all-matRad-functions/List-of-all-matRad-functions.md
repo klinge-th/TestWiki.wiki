@@ -16,7 +16,7 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
  [**matRad_generateStf.m**](matRad_generateStf.m)			| Function uses the ct, cst, pln and machine-data to create the "steering file" (stf). The stf contains the information about the rays/dose spots covering the target volume.
  [**matRad_getIsoCenter.m**](matRad_getIsoCenter.m)			| Function reads out the coordinates of all target voxels and calculates the mean of the target voxel positions (= isocenter).
  [**matRad_inversePlanning.m**](matRad_inversePlanning.m)		| Function defines the objective function according to the chosen treatment options and starts the optimization (see matRad_optimize.m). Afterwards the results are stored in the optResult struct.
- [**matRad_modCst.m**](matRad_modCst.m)					| Short-description not yet available...[[/images/underConstruction.png | width = 64px]]
+ [**matRad_modCst.m**](matRad_modCst.m)					| GUI to edit the parameters set in the cst (e.g. min/max dose, penalty,...)
  [**matRad_mxCalcDose.m**](matRad_mxCalcDose.m)				| Function calculates the actual dose distribution resulting from a given set of beam weights.
  [**matRad_objFunc.m**](matRad_objFunc.m)				| Function returns the objective function value and it's gradient for a given set of beam weights.
  [**matRad_optimize.m**](matRad_optimize.m)				| Function uses the LBSGF algorithm to minimize the objective function with respect to the bixel weights and returns the optimized weights.
