@@ -1,3 +1,5 @@
+[ [[/images/matrad02.png]] ][4]
+
 Welcome to the TestWiki wiki!
 
 This wiki is used to test the features of a wiki.
@@ -13,3 +15,4 @@ This wiki is used to test the features of a wiki.
  [1]: about-matRad
  [2]: Setting-up-matRad
  [3]: matRad-technical-documentation
+ [4]: http://e0404.github.io/matRad/
