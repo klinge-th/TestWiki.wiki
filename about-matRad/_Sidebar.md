@@ -1,10 +1,10 @@
 ﻿[**Home**](Home)
 
 - [**About matRad**](about-matRad)
-	-[Features](Features)
-	-[Development team](Development team)
-	-[Contact](Contact)
-	-[License and disclaimer](License and disclaimer)
+	-[Features](#Features)
+	-[Development team](#Development team)
+	-[Contact](#Contact)
+	-[License and disclaimer](#License and disclaimer)
 - [Setting up matRad](Setting up matRad)
 - [Technical Documentation](matRad-technical-documentation)
 
