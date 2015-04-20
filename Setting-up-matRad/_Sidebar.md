@@ -9,6 +9,8 @@
 
 **Useful resources**  
 
-- [[about-matRad]]
-- [matRad website](https://e0404.github.io/matRad/)
-- [[FAQ]]
+
+- [ [[/images/matrad03.png | height = 12px]]-website][1]
+- [[FAQ]] 
+
+[1]: https://e0404.github.io/matRad/
