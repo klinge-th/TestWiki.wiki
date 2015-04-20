@@ -7,7 +7,7 @@
 **Useful resources**  
 
 
-- [ [[/images/matrad03.png | height = 12px]] website][1]
+- [ [[/images/matrad03.png | height = 12px]]-website][1]
 - [[FAQ]] 
 
 [1]: https://e0404.github.io/matRad/
