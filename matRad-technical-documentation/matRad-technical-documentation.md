@@ -20,7 +20,7 @@ The technical documentation gives an overview of the main structure of matRad:
 
 **[List of all matRad functions](List-of-all-matRad-functions)**
 
-##File-types used in matRad
+##File-types used in [[/images/matrad03.png | height = 25px]]
 
 **[CT-data](CT-data)**
 
