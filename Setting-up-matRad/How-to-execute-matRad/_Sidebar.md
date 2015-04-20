@@ -3,8 +3,7 @@
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting up matRad)
 	- [Step 1: Get a local copy](How-to-get-a-local-copy)
-	- [Step 2: Execute matRad](How-to-execute-matRad)  
-
+	- [Step 2: Execute matRad](How-to-execute-matRad)
 		- [Step 1: Open matRad folder in MATLAB](#step1)
 		- [Step 2: Set patient-specific parameters](#step2) 
 		- [Step 3: Execute inverse planning](#step3)
