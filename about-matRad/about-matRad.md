@@ -1,19 +1,19 @@
-matRad is an open source software for radiation treatment planning of intensity-modulated photon, proton, and carbon ion therapy. matRad is developed for educational and research purposes; it is entirely written in [MATLAB](http://www.mathworks.com/products/matlab).
+﻿matRad is an open source software for radiation treatment planning of intensity-modulated photon, proton, and carbon ion therapy. matRad is developed for educational and research purposes; it is entirely written in [MATLAB](http://www.mathworks.com/products/matlab).
 
 ## Features
 matRad comprises
 * a set of MATLAB functions to model the entire treatment planning workflow,
 * example patient data, and 
-* base data for all required computations.
+* physical and biological base data for all required computations.
 
 In particular. we provide functionalities for
 * Ray tracing
 * Photon dose calculation
 * Proton dose calculation
-* Carbon ion dose calculation
-* Inverse planning
+* Carbon ion dose calculation (including 3D RBE modeling)
+* Inverse planning (based on physical dose and biological effect)
 * Multileaf collimator sequencing
-* Treatment plan visualization and evaluation
+* Basic treatment plan visualization and evaluation
 
 matRad is constantly evolving. If you are looking for a special feature do not hesitate and get in touch.
 
@@ -21,12 +21,11 @@ matRad is constantly evolving. If you are looking for a special feature do not h
 matRad development is driven by the research group [Optimization Algorithms](http://www.dkfz.de/radopt) within the [Division of Medical Physics in Radiation Oncology](http://www.dkfz.de/en/medphys) at the [German Cancer Research Center DKFZ](http://www.dkfz.de) in [Heidelberg](https://goo.gl/maps/BBo2E). Contributors at the German Cancer Research Center and beyond include
 * Mark Bangert ([DKFZ](http://www.dkfz.de))
 * Eduardo Cisternas ([DKFZ](http://www.dkfz.de))
-* Andrea Mairani ([CNAO](http://www.cnao.it/)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1))
-* Peter Ziegenhein ([ICR](http://www.icr.ac.uk/))
-* Thomas Klinge ([DKFZ](http://www.dkfz.de))
 * Oliver Jäkel ([DKFZ](http://www.dkfz.de)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1)/[Heidelberg University Clinic](http://www.heidelberg-university-hospital.com/Radiation-Therapy.137.0.html))
+* Thomas Klinge ([DKFZ](http://www.dkfz.de))
+* Andrea Mairani ([CNAO](http://www.cnao.it/)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1))
 * Hans-Peter Wieser ([DKFZ](http://www.dkfz.de))
-* Cindy Herrmann ([DKFZ](http://www.dkfz.de))
+* Peter Ziegenhein ([ICR](http://www.icr.ac.uk/))
 
 We are actively looking for beta testers that can provide external feedback on our code and developers that would like to take an active role in the future. Do not hesitate and get in touch.
 
