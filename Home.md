@@ -15,4 +15,4 @@ This wiki is used to test the features of a wiki.
  [1]: about-matRad
  [2]: Setting-up-matRad
  [3]: matRad-technical-documentation
- [4]: http://e0404.github.io/matRad/
+ [4]: https://e0404.github.io/matRad/
