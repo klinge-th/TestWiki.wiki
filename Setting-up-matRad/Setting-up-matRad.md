@@ -1,4 +1,4 @@
-﻿## This is the quick setup guide for [ [[/images/matrad03.png | height = 12px]] ][1]
+﻿## This is the quick setup guide for [ [[/images/matrad03.png | height = 25px]] ][1]
 
 
 To get matRad runing you need to:
