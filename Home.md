@@ -1,4 +1,4 @@
-##Welcome to the [ [[/images/matrad03.png | width = 200px]] ][4] wiki
+##Welcome to the [ [[/images/matrad_hat.png | width = 200px]] ][4] wiki
 
 [[/images/matrad03.png | height = 14px]] is an open source software for radiation treatment planning of intensity-modulated photon, proton, and carbon ion therapy. matRad is developed for educational and research purposes; it is entirely written in [MATLAB](http://de.mathworks.com/products/matlab/).
 
