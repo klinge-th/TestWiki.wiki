@@ -1,3 +1,3 @@
 HOW THE DVH AND THE CONFORMITY INDEX ARE CALCULATED
 
-[[/images/underConstruction.png | width = 350px]]
+[[https://rawgit.com/wiki/e0404/matRad/images/underConstruction.svg | width = 350px]]
