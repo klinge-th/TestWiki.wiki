@@ -16,7 +16,7 @@
 **Useful resources**  
 
 
-- [ [[/images/matrad03.png | height = 12px]]-website][1]
+- [ [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 12px]]-website][1]
 - [[FAQ]] 
 
 [1]: https://e0404.github.io/matRad/
