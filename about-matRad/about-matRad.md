@@ -33,7 +33,7 @@ We are actively looking for beta testers that can provide external feedback on o
 
 <a name="Contact" />
 ## Contact
-If you have any questions or wish to contribute to the development of matRad you can either write an email to the user m.bangert at the domain dkfz.de, use the GitHub functionalities to file a new issue, or directly fork the matRad repository and send pull requests with your own custom developments. What are you waiting for?
+If you have any questions or wish to contribute to the development of matRad you can either write an email to m.bangert@dkfz.de, use the GitHub functionalities to file a new issue, or directly fork the matRad repository and send pull requests with your own custom developments. What are you waiting for?
 
 <a name="License and disclaimer" />
 ## License and disclaimer
