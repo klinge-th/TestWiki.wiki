@@ -2,7 +2,7 @@
 
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting up matRad)
-- [**Technical Documentation**](matRad-technical-documentation)  
+- [Technical Documentation](matRad-technical-documentation)  
 	- **Sections:**
 		- [Patient parameters](Patient-parameters)
 		- [Generating steering file](Generating-a-steering-file)
