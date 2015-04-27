@@ -1,9 +1,8 @@
 The constraints of all defined volumes are stored inside the [cst-cell](#cell). It is structured as follows:
 
-| 1	| 2  	| 3 	| 4	| 5 | 6 |
-|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	| 
-| [**Volume index**](#VolInd) | [**Volume name**](#VolName) | [**Volume type**](#VolType) | [**Voxel indices**](#VoxInd) | [**Tissue parameters**](#TissParam) | [**Dose parameters**](#DoseParam) |
-| number to identify the volume	| string describing the volume 	| Specification whether the volume is an organ at risk (OAR), a target volume or should be ignored  | Vector containing the indices of all voxels of the CT that are covered by the volume	| Structure containing information about the tissue of the volume and it's overlap priority | Structure containing information about the constraints used to calculate the objective function value |
+<a name="cell" /a>
+_Screenshot of the cst-cell:_  
+[[/images/cstCellScreenshot.png]]
 
 | Column number | Content | Description |
 | :----------- | :--- | :--- |
@@ -13,10 +12,6 @@ The constraints of all defined volumes are stored inside the [cst-cell](#cell). 
 |   **4**	| [**Voxel indices**](#VoxInd) | Vector containing the indices of all voxels of the CT that are covered by the volume	|
 |   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the volume and it's overlap priority |
 |   **6**	| [**Dose parameters**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
-
-<a name="cell" /a>
-_Screenshot of the cst-cell:_  
-[[/images/cstCellScreenshot.png]]
 
 <a name="VolInd" /a>
 ## Volume index
