@@ -15,9 +15,9 @@
   	- **Variables:**
 		- [CT-data (ct-struct)](The-ct\-struct)
 		- [**Constraints (cst-cell)**](The-cst-cell)
-			- [Volume index](#VolInd)
-			- [Volume name](#VolName)
-			- [Volume type](#VolType)
+			- [VOI index](#VolInd)
+			- [VOI name](#VolName)
+			- [VOI type](#VolType)
 			- [Voxel indices](#VoxInd)
 			- [Tissue parameters](#TissParam)
 			- [Dose parameters](#DoseParam)
