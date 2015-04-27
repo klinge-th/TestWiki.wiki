@@ -12,6 +12,11 @@
 	- [DVH and conformity index](DVH-and-conformity-index)
 	- [List of all matRad functions](List-of-all-matRad-functions)
 
+	-[CT-data (ct-struct)](The-ct\-struct)
+	-[Constraints (cst-cell)](The-cst-cell)
+	-[Steering information (stf-struct)](The-stf-struct)
+	-[Particle base data (baseData-struct)](The-baseData-struct)
+
 **Useful resources**  
 
 
