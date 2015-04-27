@@ -4,8 +4,8 @@ The constraints of all defined volumes are stored inside the [cst-cell](#cell). 
 _Screenshot of the cst-cell:_  
 [[/images/cstCellScreenshot.png]]
 
-| Column number | Content | Description |
-| :----------- | :--- | :--- |
+| Column | Content | Description |
+| :----------: | :--- | :--- |
 |   **1** 	| [**Volume index**](#VolInd) | number to identify the volume |
 |   **2**	| [**Volume name**](#VolName) | string describing the volume |
 |   **3**	| [**Volume type**](#VolType) | Specification whether the volume is an organ at risk (OAR), a target volume or should be ignored  |
