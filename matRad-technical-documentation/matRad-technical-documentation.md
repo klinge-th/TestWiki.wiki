@@ -2,6 +2,7 @@ The technical documentation gives an overview of the main structure of matRad:
 
 [[/images/technicalWorkflow.png]]
 
+<a name="sections" /a>
 ##Sections of the [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]-script
 
 **[Patient parameters](Patient-parameters)**
@@ -20,6 +21,7 @@ The technical documentation gives an overview of the main structure of matRad:
 
 **[List of all matRad functions](List-of-all-matRad-functions)**
 
+<a name="variables" /a>
 ##Variables used in [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]
 
 **[CT-data (ct-struct)](The-ct\-struct)**
