@@ -1,6 +1,6 @@
 The ct structure contains the 3D-CT-cube [(cube)](#ct-cube), obtained from the planning-CT, and the voxel resolution [(resolution)](#resolution).
 
-[ct-struct:](/images/ctDataScreenshot)
+[ct-struct:](/images/ctDataScreenshot.png)
 
 <a name="ct-cube"/>
 ## cube
