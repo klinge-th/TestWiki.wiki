@@ -30,8 +30,8 @@ The volume type specifies how the volume is considered during the treatment plan
 
 | Volume type | handling during treatment planning |
 | :---------: | :--------------------------------: |
-| TARGET      | The volume will be **covered by dose spots** (defined in str). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
-| OAR         | The volume will be **spared by dose spots** (defined in str). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
+| TARGET      | The volume will be **covered by dose spots** (defined in [str](The-stf-struct)). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
+| OAR         | The volume will be **spared by dose spots** (defined in [str](The-stf-struct)). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
 | IGNORED     | The volume will not be considered during the treatment planning. |
 
 <a name="VoxInd" /a>
