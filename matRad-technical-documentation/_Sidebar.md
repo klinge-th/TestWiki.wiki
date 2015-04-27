@@ -12,8 +12,7 @@
 	- [Dose visualization](Visualizing-the-dose-distribution)
 	- [DVH and conformity index](DVH-and-conformity-index)
 	- [List of all matRad functions](List-of-all-matRad-functions)
-
-	Variables:
+	**Variables:**
 	- [CT-data (ct-struct)](The-ct\-struct)
 	- [Constraints (cst-cell)](The-cst-cell)
 	- [Steering information (stf-struct)](The-stf-struct)
