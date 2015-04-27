@@ -3,7 +3,7 @@
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting up matRad)
 - [**Technical Documentation**](matRad-technical-documentation)  
-	- [Sections:](#sections)
+	- **Sections:**
 		- [Patient parameters](Patient-parameters)
 		- [Generating steering file](Generating-a-steering-file)
 		- [Calculating dose-influence matrix (Dij)](Calculating-the-dose-influence-matrix)
@@ -12,7 +12,7 @@
 		- [Dose visualization](Visualizing-the-dose-distribution)
 		- [DVH and conformity index](DVH-and-conformity-index)
 		- [List of all matRad functions](List-of-all-matRad-functions)
-  	- [Variables:](#variables)
+  	- **Variables:**
 		- [CT-data (ct-struct)](The-ct\-struct)
 		- [Constraints (cst-cell)](The-cst-cell)
 		- [Steering information (stf-struct)](The-stf-struct)
