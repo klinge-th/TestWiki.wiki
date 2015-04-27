@@ -22,10 +22,10 @@ The technical documentation gives an overview of the main structure of matRad:
 
 ##Variables used in [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]
 
-**[ct-struct](CT-data)**
+**[CT-data (ct-struct)](The-ct-struct)**
 
-**[Constraints (cst-cell)](cst-cell)**
+**[Constraints (cst-cell)](The-cst-cell)**
 
-**[Steering information (stf-struct)](stf-struct)**
+**[Steering information (stf-struct)](The-stf-struct)**
 
-**[Particle base data](Particle-base-data)**
+**[Particle base data (baseData-struct)](The-baseData-struct)**
