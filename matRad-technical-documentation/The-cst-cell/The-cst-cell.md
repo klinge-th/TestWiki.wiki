@@ -30,9 +30,9 @@ The VOI type specifies how the volume is considered during the treatment plannin
 
 | VOI type | handling during treatment planning |
 | :---------: | :--------------------------------: |
-| **TARGET** | The VOI will be **covered by dose spots** (defined in [stf](The-stf-struct)). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
-| **OAR** | The VOI will be **spared by dose spots** (defined in [stf](The-stf-struct)). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
-| **IGNORED** | The VOI will not be considered during the treatment planning. |
+| _**TARGET**_ | The VOI will be **covered by dose spots** (defined in [stf](The-stf-struct)). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
+| _**OAR**_ | The VOI will be **spared by dose spots** (defined in [stf](The-stf-struct)). During the fluence optimization it will be considered according to the defined [dose constraints](#DoseParam). |
+| _**IGNORED**_ | The VOI will not be considered during the treatment planning. |
 
 <a name="VoxInd" /a>
 ## Voxel indices
