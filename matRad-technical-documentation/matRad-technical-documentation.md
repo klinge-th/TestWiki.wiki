@@ -22,7 +22,7 @@ The technical documentation gives an overview of the main structure of matRad:
 
 ##Variables used in [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]
 
-**[CT-data (ct-struct)](The-ct/-struct)**
+**[CT-data (ct-struct)](The-ct\-struct)**
 
 **[Constraints (cst-cell)](The-cst-cell)**
 
