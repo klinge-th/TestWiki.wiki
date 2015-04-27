@@ -11,7 +11,8 @@
 	- [Sequencing](Sequencing)
 	- [Dose visualization](Visualizing-the-dose-distribution)
 	- [DVH and conformity index](DVH-and-conformity-index)
-	- [List of all matRad functions](List-of-all-matRad-functions)  
+	- [List of all matRad functions](List-of-all-matRad-functions)
+  
 	**Variables:**
 	- [CT-data (ct-struct)](The-ct\-struct)
 	- [Constraints (cst-cell)](The-cst-cell)
