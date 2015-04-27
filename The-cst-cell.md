@@ -37,6 +37,9 @@ The volume type specifies how the volume is considered during the treatment plan
 <a name="VoxInd" /a>
 ## Voxel indices
 
+The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the volume are stored in a vector (see [cst-cell](#cell)).  
+As the same voxel can be covered by more than one volume, the overlap priority (see [tissue parameters](#TissParam)) is defined to handle this discrepancy when calculating the objective function value.
+
 <a name="TissParam" /a>
 ## Tissue parameters
 [[/images/cstCellTissueParametersScreenshot.png]]
