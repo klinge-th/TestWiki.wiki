@@ -1,4 +1,4 @@
-The constraints of all defined volumes are stored inside the [cst-cell](#cell). It is structured as follows:
+The constraints of all defined volumes of interest (VOIs) are stored inside the [cst-cell](#cell). It is structured as follows:
 
 <a name="cell" /a>
 _Screenshot of the cst-cell:_  
@@ -6,9 +6,9 @@ _Screenshot of the cst-cell:_
 
 | Column | Content | Description |
 | :----------: | :--- | :--- |
-|   **1** 	| [**Volume index**](#VolInd) | number to identify the volume |
-|   **2**	| [**Volume name**](#VolName) | string describing the volume |
-|   **3**	| [**Volume type**](#VolType) | Specification whether the volume is an organ at risk (OAR), a target volume or should be ignored  |
+|   **1** 	| [**VOI index**](#VolInd) | number to identify the volume |
+|   **2**	| [**VOI name**](#VolName) | string describing the volume |
+|   **3**	| [**VOI type**](#VolType) | Specification whether the volume is an organ at risk (OAR), a target volume or should be ignored  |
 |   **4**	| [**Voxel indices**](#VoxInd) | Vector containing the indices of all voxels of the CT that are covered by the volume	|
 |   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the volume and it's overlap priority |
 |   **6**	| [**Dose parameters**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
@@ -43,6 +43,13 @@ As the same voxel can be covered by more than one volume, the overlap priority (
 <a name="TissParam" /a>
 ## Tissue parameters
 [[/images/cstCellTissueParametersScreenshot.png]]
+
+|  Field 	|  Description 	|
+| :---	| :---	|
+| Tissue class 	| The [baseData-struct](The-baseData-struct) contains depth-dependent &#945;- and &#946;- values, which are different depending on the tissue class. This parameter defines the tissue class of the VOI |
+|   &#945;<sub>X<sub/>	|   	|
+|   &#946;<sub>X<sub/>	|   	|
+|   Priority	|   	|
 
 <a name="DoseParam" /a>
 ## Dose parameters
