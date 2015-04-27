@@ -46,10 +46,10 @@ As the same voxel can be covered by more than one VOI, the overlap priority (see
 
 |  Field 	|  Description 	|
 | :---	| :---	|
-| Tissue class 	| The [baseData-struct](The-baseData-struct) contains depth-dependent &#945;- and &#946;- values, which are different depending on the tissue class. This parameter defines the tissue class of the VOI |
-|   &#945;<sub>X<sub/>	|   	|
-|   &#946;<sub>X<sub/>	|   	|
-|   Priority	|   	|
+| **Tissue class** 	| The [baseData-struct](The-baseData-struct) contains depth-dependent &#945;- and &#946;- values, which are different depending on the tissue class. This parameter defines the tissue class of the VOI. |
+| **&#945;<sub>X<sub/>** | &#945; is the linear parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [baseData-struct](The-baseData-struct) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](matRad_bioObjFunc.m). |
+| **&#946;<sub>X<sub/>** | &#946; is the linear parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [baseData-struct](The-baseData-struct) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](matRad_bioObjFunc.m). |
+| **Priority** | The overlap priority defines to which VOI a voxel belongs, if there are several VOIs covering the voxel. If the overlap priority is the same for two VOIs, 	|
 
 <a name="DoseParam" /a>
 ## Dose parameters
