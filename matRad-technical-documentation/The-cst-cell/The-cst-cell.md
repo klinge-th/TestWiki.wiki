@@ -53,4 +53,25 @@ As the same voxel can be covered by more than one VOI, the overlap priority (see
 
 <a name="DoseParam" /a>
 ## Dose parameters
+
+Inside this struct there are two fields ([see screenshot](#doseScreenshot)): the [parameter](#parameter) and the [type](#type). 
+<a name="doseScreenshot" /a>
 [[/images/cstCellDoseParametersScreenshot.png]]
+
+<a name="parameter" /a>
+The **parameter** field contains the information about the threshold dose and the penalty for each VOI:
+
+|  Parameter 1 	| Parameter 2  	|
+|---	|---	|
+|   penalty value	| threshold value  	|
+
+<a name="type" /a>
+The **type** field contains the information about how to treat deviations from the threshold dose:
+
+|   Type	        |   Effect on the objective function	|
+|---	                |---	|
+| square underdosing  	|   	|
+| square overdosing  	|   	|
+| square deviation  	|   	|
+| mean  	        |   	|
+| EUD  	                |   	|
