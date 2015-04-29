@@ -58,6 +58,8 @@ Inside this struct there are 3 fields (see [screenshot-_square deviation_](#dose
 
 <a name="doseScreenshot" /a>
 [[/images/cstCellDoseParametersScreenshot.png]]
+<a name="EUDscreenshot" /a>
+[[/images/cstCellDoseParametersScreenshot2.png]]
 
 <a name="parameter" /a>
 The **parameter** field contains the information about the threshold dose and the penalty for each VOI:
@@ -65,8 +67,6 @@ The **parameter** field contains the information about the threshold dose and th
 |  Parameter 1 	| Parameter 2  	|
 |---	|---	|
 |   penalty value	| threshold value  	|
-
-<a name="EUDscreenshot" /a>
 
 <a name="exponent" /a>
 The **exponent** field contains the exponent _a_ for the EUD-method (see [type](#type)).  
@@ -77,8 +77,8 @@ The **type** field contains the information about how to treat deviations from t
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|
-| square underdosing  	| Only dose values lower than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
-| square overdosing  	| Only dose values larger than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
-| square deviation  	| Both dose values larger and smaller than the threshold dose for this VOI are considered for the objective function. All deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.   	|
-| mean  	        | This method is only available, when using the physical optimization. All dose values inside this VOI are weighted with the specified, and normalized (see above), penalty (for this method no threshold dose is defined) and added to the objective function value.   	|
-| EUD  	                | EUD is the abbreviation for equivalent uniform dose. For this method a penalty and an exponent _a_ have to be defined. For the calculation of the objective function value the dose in each voxel is taken to the power of _a_. Then the sum of all these values is taken (&#8721; D<sub>i</sub><sup>a</sup> ) and divided by the number of voxels. The _a_-th root of this value is then multiplied with the penalty and added to the objective function value. This method is only available for the physical optimization.	|
+| **square underdosing**  	| Only dose values lower than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
+| **square overdosing**  	| Only dose values larger than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
+| **square deviation**  	| Both dose values larger and smaller than the threshold dose for this VOI are considered for the objective function. All deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.   	|
+| **mean**  	        | This method is only available, when using the physical optimization. All dose values inside this VOI are weighted with the specified, and normalized (see above), penalty (for this method no threshold dose is defined) and added to the objective function value.   	|
+| **EUD**  	                | EUD is the abbreviation for equivalent uniform dose. For this method a penalty and an exponent _a_ have to be defined. For the calculation of the objective function value the dose in each voxel is taken to the power of _a_. Then the sum of all these values is taken (&#8721; D<sub>i</sub><sup>a</sup> ) and divided by the number of voxels. The _a_-th root of this value is then multiplied with the penalty and added to the objective function value. This method is only available for the physical optimization.	|
