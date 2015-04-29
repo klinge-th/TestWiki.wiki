@@ -70,8 +70,8 @@ The **type** field contains the information about how to treat deviations from t
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|
-| square underdosing  	|   	|
-| square overdosing  	|   	|
-| square deviation  	|   	|
+| square underdosing  	| Only dose values lower than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
+| square overdosing  	| Only dose values larger than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
+| square deviation  	| Both dose values larger and smaller than the threshold dose for this VOI are considered for the objective function. All deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.   	|
 | mean  	        |   	|
 | EUD  	                |   	|
