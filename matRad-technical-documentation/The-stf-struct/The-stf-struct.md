@@ -19,6 +19,14 @@
 _Screenshot of the stf.ray substructure:_  
 [[/images/stfStructRayScreenshot.png]]
 
+| Field  	| Description  	|
+|:---:	| ---	|
+|  **ray position** _(beam's eye view)_	| source point of the ray from the beam's eye view.  	|
+|  **target point** _(beam's eye view)_	| target point of the ray from the beam's eye view.  	|
+|  **ray position** _(LPS-coordinates)_ | source point of the ray in the [LPS coordinate system.](The-LPS-Coordinate-System)  	|
+|  **target point** _(LPS-coordinates)_ | target point of the ray in the [LPS coordinate system.](The-LPS-Coordinate-System)  	|
+|  [**energy**](#energy)| _Photons_: NaN. _Particles_: Energy values of the dose spots along the ray. The number of energies corresponds to the [number of bixels per ray](#nomOfBixels). 	|
+
 <a name="energy" \a>
 ### stf.ray.energy substructure
 _Screenshot of the stf.ray.energy substructure:_  
