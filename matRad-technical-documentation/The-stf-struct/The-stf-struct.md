@@ -10,7 +10,7 @@
 | **number of Rays**		| Number of rays for each beam |
 | **ray**				| the [ray substructure](#ray) contains the information about the position and orientation of each ray / bixel for a single beam   		|
 | **source point**			| Position of the beam source in LPS coordinates	|
-| **number of bixels per ray**	| _Photons_: each ray is a single bixel. _Particles_: [number of bixels / dose spots along each ray](numOfBixels) |
+| **number of bixels per ray**	| _Photons_: each ray is a single bixel. _Particles_: [number of bixels / dose spots along each ray](#numOfBixels) |
 | **total number of bixels**	| total number of bixels for each beam	|
 
 
