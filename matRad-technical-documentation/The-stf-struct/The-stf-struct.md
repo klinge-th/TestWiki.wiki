@@ -41,5 +41,8 @@ _Screenshot of the stf.ray.energy substructure:_
 
 <a name="numOfBixels" \a>
 ## stf.numOfBixels substructure
+
+The _stf.numOfBixels_ substructure contains the number of bixels / dose spots for every ray of the specified beam. This corresponds to the number of energy values per ray in the [_stf.ray_](#ray) substructure.
+
 _Screenshot of the stf.numOfBixels substructure:_  
 [[/images/stfStructNumOfBixelsScreenshot.png]]
