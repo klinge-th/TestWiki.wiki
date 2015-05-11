@@ -6,16 +6,19 @@
 | **gantry angle**			| specification of the gantry angle for each beam in °. Range: 0° - 359° |
 | **couch angle**  			| specification of the couch angle for each beam in °. Range: 0°- 359° |
 | **bixel width**  			| _Photons_: lateral width of each bixel. _Particles_: lateral spot spacing. |
-| **radiation mode**		| Specification of the radiation mode. Options are: 'photons', 'protons' or 'carbon' |
-| **number of Rays**		| Number of rays for each beam |
-| **ray**				| the [ray substructure](#ray) contains the information about the position and orientation of each ray / bixel for a single beam   		|
-| **source point**			| Position of the beam source in LPS coordinates	|
+| **radiation mode**		| specification of the radiation mode. Options are: 'photons', 'protons' or 'carbon'. |
+| **number of Rays**		| number of rays for each beam |
+| **ray**				| the [ray substructure](#ray) contains the information about the position and orientation of each ray / bixel for a single beam.  		|
+| **source point**			| position of the beam source in [LPS coordinates.](The-LPS-Coordinate-System)	|
 | **number of bixels per ray**	| _Photons_: each ray is a single bixel. _Particles_: [number of bixels / dose spots along each ray](#numOfBixels) |
-| **total number of bixels**	| total number of bixels for each beam	|
+| **total number of bixels**	| total number of bixels for each beam.	|
 
 
 <a name="ray" \a>
 ## stf.ray substructure
+The _stf.ray_ substructure contains the information about the position and orientation of each ray / bixel for a single beam
+
+
 _Screenshot of the stf.ray substructure:_  
 [[/images/stfStructRayScreenshot.png]]
 
